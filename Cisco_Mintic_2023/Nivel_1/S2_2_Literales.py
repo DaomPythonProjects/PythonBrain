@@ -1,0 +1,8 @@
+print("2")
+print(2)
+print(0o123)
+print(0x123)
+print(0.001)
+print("I'm Monty Python.")
+print(True > False)
+print(True < False)
